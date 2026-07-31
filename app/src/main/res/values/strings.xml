@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Jan Vaani Hub</string>
+    <string name="notification_channel_name">Jan Vaani News Alerts</string>
+    <string name="notification_channel_desc">Notifications for breaking regional news, development updates, and daily briefs.</string>
+</resources>

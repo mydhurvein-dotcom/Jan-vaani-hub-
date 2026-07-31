@@ -1,0 +1,6 @@
+{
+  "name": "Jan Vaani Hub",
+  "description": "Regional news and updates feed from Jan Vaani Hub with offline reading, breaking news push notifications, and category bookmarking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
